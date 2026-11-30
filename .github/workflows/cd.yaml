@@ -14,7 +14,7 @@ permissions:
   contents: read
 
 env:
-  BUILD_LABEL: ${{ github.ref == 'refs/heads/master' && 'latest' || github.ref == 'refs/heads/staging' && 'staging-latest' || github.ref_type == 'tag' && github.ref_name || github.sha }}
+  BUILD_LABEL: ${{ github.ref == 'refs/heads/master' && 'latest' || github.ref == 'refs/heads/grim' && 'staging-latest' || github.ref_type == 'tag' && github.ref_name || github.sha }}
 
 concurrency:
   group: cd-${{ github.ref }}
